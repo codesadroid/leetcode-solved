@@ -32,6 +32,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
 | [0876-middle-of-the-linked-list](https://github.com/codesadroid/leetcode-solved/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/codesadroid/leetcode-solved/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | ------- |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
 | ------- |
@@ -68,4 +70,8 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
