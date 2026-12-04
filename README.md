@@ -6,12 +6,14 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Hash Table
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/codesadroid/leetcode-solved/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
 ## Linked List
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/codesadroid/leetcode-solved/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0141-linked-list-cycle](https://github.com/codesadroid/leetcode-solved/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/codesadroid/leetcode-solved/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/codesadroid/leetcode-solved/tree/master/0328-odd-even-linked-list) |
@@ -21,6 +23,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/codesadroid/leetcode-solved/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0141-linked-list-cycle](https://github.com/codesadroid/leetcode-solved/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0142-linked-list-cycle-ii) |
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
 | [0876-middle-of-the-linked-list](https://github.com/codesadroid/leetcode-solved/tree/master/0876-middle-of-the-linked-list) |
@@ -28,6 +31,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/codesadroid/leetcode-solved/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0142-linked-list-cycle-ii) |
 ## Recursion
 |  |
