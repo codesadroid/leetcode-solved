@@ -26,6 +26,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/codesadroid/leetcode-solved/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/codesadroid/leetcode-solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/codesadroid/leetcode-solved/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/codesadroid/leetcode-solved/tree/master/0160-intersection-of-two-linked-lists) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/codesadroid/leetcode-solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0054-spiral-matrix](https://github.com/codesadroid/leetcode-solved/tree/master/0054-spiral-matrix) |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
