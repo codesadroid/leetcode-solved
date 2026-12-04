@@ -55,6 +55,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/codesadroid/leetcode-solved/tree/master/0283-move-zeroes) |
+| [0704-binary-search](https://github.com/codesadroid/leetcode-solved/tree/master/0704-binary-search) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
@@ -92,6 +93,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/codesadroid/leetcode-solved/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
