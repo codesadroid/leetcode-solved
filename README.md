@@ -11,6 +11,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0142-linked-list-cycle-ii) |
+| [0328-odd-even-linked-list](https://github.com/codesadroid/leetcode-solved/tree/master/0328-odd-even-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
