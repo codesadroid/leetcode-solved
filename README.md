@@ -7,6 +7,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
 ## Linked List
 |  |
 | ------- |
@@ -29,9 +30,26 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
 ## Math
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
