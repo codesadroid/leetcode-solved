@@ -10,6 +10,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0142-linked-list-cycle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/codesadroid/leetcode-solved/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 ## Linked List
 |  |
 | ------- |
@@ -51,12 +52,14 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0054-spiral-matrix](https://github.com/codesadroid/leetcode-solved/tree/master/0054-spiral-matrix) |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/codesadroid/leetcode-solved/tree/master/0002-add-two-numbers) |
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -65,6 +68,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 ## Counting
 |  |
 | ------- |
@@ -82,4 +86,12 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/codesadroid/leetcode-solved/tree/master/0054-spiral-matrix) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
