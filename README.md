@@ -12,6 +12,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/codesadroid/leetcode-solved/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/codesadroid/leetcode-solved/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/codesadroid/leetcode-solved/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0142-linked-list-cycle-ii) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/codesadroid/leetcode-solved/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/codesadroid/leetcode-solved/tree/master/0206-reverse-linked-list) |
 ## Array
 |  |
@@ -45,6 +47,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/codesadroid/leetcode-solved/tree/master/0002-add-two-numbers) |
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
 ## Divide and Conquer
 |  |
