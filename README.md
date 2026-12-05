@@ -100,4 +100,16 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
+## Tree
+|  |
+| ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0701-insert-into-a-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0701-insert-into-a-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0701-insert-into-a-binary-search-tree) |
 <!---LeetCode Topics End-->
