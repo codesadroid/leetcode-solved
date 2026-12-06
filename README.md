@@ -53,6 +53,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/codesadroid/leetcode-solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0054-spiral-matrix](https://github.com/codesadroid/leetcode-solved/tree/master/0054-spiral-matrix) |
+| [0119-pascals-triangle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
@@ -115,4 +116,8 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/codesadroid/leetcode-solved/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0701-insert-into-a-binary-search-tree) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0119-pascals-triangle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0119-pascals-triangle-ii) |
 <!---LeetCode Topics End-->
