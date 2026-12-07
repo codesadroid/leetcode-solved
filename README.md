@@ -6,6 +6,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/codesadroid/leetcode-solved/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/codesadroid/leetcode-solved/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/codesadroid/leetcode-solved/tree/master/0160-intersection-of-two-linked-lists) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/codesadroid/leetcode-solved/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/codesadroid/leetcode-solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/codesadroid/leetcode-solved/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/codesadroid/leetcode-solved/tree/master/0054-spiral-matrix) |
