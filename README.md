@@ -30,6 +30,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/codesadroid/leetcode-solved/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/codesadroid/leetcode-solved/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/codesadroid/leetcode-solved/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/codesadroid/leetcode-solved/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/codesadroid/leetcode-solved/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0142-linked-list-cycle-ii) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | ------- |
 | [0001-two-sum](https://github.com/codesadroid/leetcode-solved/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/codesadroid/leetcode-solved/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/codesadroid/leetcode-solved/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/codesadroid/leetcode-solved/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/codesadroid/leetcode-solved/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/codesadroid/leetcode-solved/tree/master/0054-spiral-matrix) |
