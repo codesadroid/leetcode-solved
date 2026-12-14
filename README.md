@@ -13,6 +13,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0160-intersection-of-two-linked-lists](https://github.com/codesadroid/leetcode-solved/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/codesadroid/leetcode-solved/tree/master/0560-subarray-sum-equals-k) |
 ## Linked List
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/codesadroid/leetcode-solved/tree/master/0283-move-zeroes) |
+| [0560-subarray-sum-equals-k](https://github.com/codesadroid/leetcode-solved/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/codesadroid/leetcode-solved/tree/master/0704-binary-search) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
@@ -171,4 +173,8 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0104-maximum-depth-of-binary-tree) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/codesadroid/leetcode-solved/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
