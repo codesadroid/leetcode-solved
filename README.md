@@ -12,6 +12,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0142-linked-list-cycle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/codesadroid/leetcode-solved/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/codesadroid/leetcode-solved/tree/master/0560-subarray-sum-equals-k) |
 ## Linked List
@@ -72,6 +73,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0119-pascals-triangle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/codesadroid/leetcode-solved/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/codesadroid/leetcode-solved/tree/master/0560-subarray-sum-equals-k) |
@@ -97,15 +99,18 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0018-4sum](https://github.com/codesadroid/leetcode-solved/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/codesadroid/leetcode-solved/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0229-majority-element-ii) |
 ## Simulation
 |  |
 | ------- |
