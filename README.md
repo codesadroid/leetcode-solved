@@ -81,6 +81,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0283-move-zeroes](https://github.com/codesadroid/leetcode-solved/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/codesadroid/leetcode-solved/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/codesadroid/leetcode-solved/tree/master/0704-binary-search) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/codesadroid/leetcode-solved/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
@@ -148,6 +149,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/codesadroid/leetcode-solved/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0701-insert-into-a-binary-search-tree) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -156,6 +158,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/codesadroid/leetcode-solved/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0701-insert-into-a-binary-search-tree) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
@@ -169,6 +172,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/codesadroid/leetcode-solved/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0701-insert-into-a-binary-search-tree) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -182,6 +186,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0094-binary-tree-inorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0145-binary-tree-postorder-traversal) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -222,4 +227,8 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 <!---LeetCode Topics End-->
