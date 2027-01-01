@@ -85,6 +85,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0704-binary-search](https://github.com/codesadroid/leetcode-solved/tree/master/0704-binary-search) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/codesadroid/leetcode-solved/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1441-build-an-array-with-stack-operations](https://github.com/codesadroid/leetcode-solved/tree/master/1441-build-an-array-with-stack-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
@@ -123,6 +124,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/codesadroid/leetcode-solved/tree/master/0054-spiral-matrix) |
+| [1441-build-an-array-with-stack-operations](https://github.com/codesadroid/leetcode-solved/tree/master/1441-build-an-array-with-stack-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Matrix
 |  |
@@ -200,6 +202,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0150-evaluate-reverse-polish-notation](https://github.com/codesadroid/leetcode-solved/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0636-exclusive-time-of-functions](https://github.com/codesadroid/leetcode-solved/tree/master/0636-exclusive-time-of-functions) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1441-build-an-array-with-stack-operations](https://github.com/codesadroid/leetcode-solved/tree/master/1441-build-an-array-with-stack-operations) |
 ## Depth-First Search
 |  |
 | ------- |
