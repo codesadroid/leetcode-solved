@@ -80,6 +80,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/codesadroid/leetcode-solved/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/codesadroid/leetcode-solved/tree/master/0560-subarray-sum-equals-k) |
+| [0636-exclusive-time-of-functions](https://github.com/codesadroid/leetcode-solved/tree/master/0636-exclusive-time-of-functions) |
 | [0704-binary-search](https://github.com/codesadroid/leetcode-solved/tree/master/0704-binary-search) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/codesadroid/leetcode-solved/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0094-binary-tree-inorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0145-binary-tree-postorder-traversal) |
+| [0636-exclusive-time-of-functions](https://github.com/codesadroid/leetcode-solved/tree/master/0636-exclusive-time-of-functions) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Depth-First Search
 |  |
