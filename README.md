@@ -16,6 +16,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/codesadroid/leetcode-solved/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/codesadroid/leetcode-solved/tree/master/0560-subarray-sum-equals-k) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/codesadroid/leetcode-solved/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Linked List
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0636-exclusive-time-of-functions](https://github.com/codesadroid/leetcode-solved/tree/master/0636-exclusive-time-of-functions) |
 | [0704-binary-search](https://github.com/codesadroid/leetcode-solved/tree/master/0704-binary-search) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/codesadroid/leetcode-solved/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/codesadroid/leetcode-solved/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1441-build-an-array-with-stack-operations](https://github.com/codesadroid/leetcode-solved/tree/master/1441-build-an-array-with-stack-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -112,6 +114,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/codesadroid/leetcode-solved/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting
 |  |
 | ------- |
@@ -259,4 +262,8 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/codesadroid/leetcode-solved/tree/master/0543-diameter-of-binary-tree) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/codesadroid/leetcode-solved/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
