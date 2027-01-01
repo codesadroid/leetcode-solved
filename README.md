@@ -73,6 +73,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0088-merge-sorted-array](https://github.com/codesadroid/leetcode-solved/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/codesadroid/leetcode-solved/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0119-pascals-triangle-ii) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/codesadroid/leetcode-solved/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/codesadroid/leetcode-solved/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/codesadroid/leetcode-solved/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | ------- |
 | [0002-add-two-numbers](https://github.com/codesadroid/leetcode-solved/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/codesadroid/leetcode-solved/tree/master/0048-rotate-image) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/codesadroid/leetcode-solved/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/codesadroid/leetcode-solved/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 ## Divide and Conquer
@@ -195,6 +197,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0094-binary-tree-inorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0145-binary-tree-postorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/codesadroid/leetcode-solved/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0636-exclusive-time-of-functions](https://github.com/codesadroid/leetcode-solved/tree/master/0636-exclusive-time-of-functions) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Depth-First Search
