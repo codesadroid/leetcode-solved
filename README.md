@@ -92,6 +92,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/codesadroid/leetcode-solved/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/codesadroid/leetcode-solved/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1441-build-an-array-with-stack-operations](https://github.com/codesadroid/leetcode-solved/tree/master/1441-build-an-array-with-stack-operations) |
+| [1470-shuffle-the-array](https://github.com/codesadroid/leetcode-solved/tree/master/1470-shuffle-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
