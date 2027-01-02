@@ -95,6 +95,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/codesadroid/leetcode-solved/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1441-build-an-array-with-stack-operations](https://github.com/codesadroid/leetcode-solved/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/codesadroid/leetcode-solved/tree/master/1470-shuffle-the-array) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/codesadroid/leetcode-solved/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1929-concatenation-of-array](https://github.com/codesadroid/leetcode-solved/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
@@ -218,6 +219,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0739-daily-temperatures](https://github.com/codesadroid/leetcode-solved/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1441-build-an-array-with-stack-operations](https://github.com/codesadroid/leetcode-solved/tree/master/1441-build-an-array-with-stack-operations) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/codesadroid/leetcode-solved/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -269,6 +271,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | ------- |
 | [0739-daily-temperatures](https://github.com/codesadroid/leetcode-solved/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/codesadroid/leetcode-solved/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## DP on Trees
 |  |
 | ------- |
