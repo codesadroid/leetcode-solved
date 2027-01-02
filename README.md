@@ -73,6 +73,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0054-spiral-matrix](https://github.com/codesadroid/leetcode-solved/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/codesadroid/leetcode-solved/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/codesadroid/leetcode-solved/tree/master/0075-sort-colors) |
+| [0084-largest-rectangle-in-histogram](https://github.com/codesadroid/leetcode-solved/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/codesadroid/leetcode-solved/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/codesadroid/leetcode-solved/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0119-pascals-triangle-ii) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/codesadroid/leetcode-solved/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0145-binary-tree-postorder-traversal) |
@@ -269,6 +271,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/codesadroid/leetcode-solved/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/codesadroid/leetcode-solved/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/codesadroid/leetcode-solved/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -280,4 +283,8 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/codesadroid/leetcode-solved/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/codesadroid/leetcode-solved/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
