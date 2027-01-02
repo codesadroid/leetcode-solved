@@ -84,6 +84,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0229-majority-element-ii](https://github.com/codesadroid/leetcode-solved/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/codesadroid/leetcode-solved/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/codesadroid/leetcode-solved/tree/master/0283-move-zeroes) |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/codesadroid/leetcode-solved/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/codesadroid/leetcode-solved/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/codesadroid/leetcode-solved/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/codesadroid/leetcode-solved/tree/master/0560-subarray-sum-equals-k) |
@@ -303,4 +304,8 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/codesadroid/leetcode-solved/tree/master/0232-implement-queue-using-stacks) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/codesadroid/leetcode-solved/tree/master/0373-find-k-pairs-with-smallest-sums) |
 <!---LeetCode Topics End-->
