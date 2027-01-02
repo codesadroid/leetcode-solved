@@ -97,6 +97,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [1441-build-an-array-with-stack-operations](https://github.com/codesadroid/leetcode-solved/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/codesadroid/leetcode-solved/tree/master/1470-shuffle-the-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/codesadroid/leetcode-solved/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/codesadroid/leetcode-solved/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/codesadroid/leetcode-solved/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
@@ -139,6 +140,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | ------- |
 | [0054-spiral-matrix](https://github.com/codesadroid/leetcode-solved/tree/master/0054-spiral-matrix) |
 | [1441-build-an-array-with-stack-operations](https://github.com/codesadroid/leetcode-solved/tree/master/1441-build-an-array-with-stack-operations) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/codesadroid/leetcode-solved/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/codesadroid/leetcode-solved/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Matrix
@@ -222,6 +224,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1441-build-an-array-with-stack-operations](https://github.com/codesadroid/leetcode-solved/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/codesadroid/leetcode-solved/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/codesadroid/leetcode-solved/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -287,4 +290,8 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/codesadroid/leetcode-solved/tree/master/0084-largest-rectangle-in-histogram) |
+## Queue
+|  |
+| ------- |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/codesadroid/leetcode-solved/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 <!---LeetCode Topics End-->
