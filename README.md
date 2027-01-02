@@ -99,6 +99,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/codesadroid/leetcode-solved/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/codesadroid/leetcode-solved/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/codesadroid/leetcode-solved/tree/master/1929-concatenation-of-array) |
+| [2073-time-needed-to-buy-tickets](https://github.com/codesadroid/leetcode-solved/tree/master/2073-time-needed-to-buy-tickets) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
@@ -142,6 +143,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [1441-build-an-array-with-stack-operations](https://github.com/codesadroid/leetcode-solved/tree/master/1441-build-an-array-with-stack-operations) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/codesadroid/leetcode-solved/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/codesadroid/leetcode-solved/tree/master/1929-concatenation-of-array) |
+| [2073-time-needed-to-buy-tickets](https://github.com/codesadroid/leetcode-solved/tree/master/2073-time-needed-to-buy-tickets) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/codesadroid/leetcode-solved/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Matrix
 |  |
@@ -294,4 +296,5 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 |  |
 | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/codesadroid/leetcode-solved/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2073-time-needed-to-buy-tickets](https://github.com/codesadroid/leetcode-solved/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
