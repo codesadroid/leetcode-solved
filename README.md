@@ -221,6 +221,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0144-binary-tree-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/codesadroid/leetcode-solved/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0232-implement-queue-using-stacks](https://github.com/codesadroid/leetcode-solved/tree/master/0232-implement-queue-using-stacks) |
 | [0636-exclusive-time-of-functions](https://github.com/codesadroid/leetcode-solved/tree/master/0636-exclusive-time-of-functions) |
 | [0739-daily-temperatures](https://github.com/codesadroid/leetcode-solved/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -295,6 +296,11 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/codesadroid/leetcode-solved/tree/master/0232-implement-queue-using-stacks) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/codesadroid/leetcode-solved/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/codesadroid/leetcode-solved/tree/master/2073-time-needed-to-buy-tickets) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/codesadroid/leetcode-solved/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
