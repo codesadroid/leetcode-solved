@@ -89,6 +89,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0636-exclusive-time-of-functions](https://github.com/codesadroid/leetcode-solved/tree/master/0636-exclusive-time-of-functions) |
 | [0645-set-mismatch](https://github.com/codesadroid/leetcode-solved/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/codesadroid/leetcode-solved/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/codesadroid/leetcode-solved/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/codesadroid/leetcode-solved/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/codesadroid/leetcode-solved/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 | [0145-binary-tree-postorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/codesadroid/leetcode-solved/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0636-exclusive-time-of-functions](https://github.com/codesadroid/leetcode-solved/tree/master/0636-exclusive-time-of-functions) |
+| [0739-daily-temperatures](https://github.com/codesadroid/leetcode-solved/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1441-build-an-array-with-stack-operations](https://github.com/codesadroid/leetcode-solved/tree/master/1441-build-an-array-with-stack-operations) |
 ## Depth-First Search
@@ -265,6 +267,7 @@ A collection of LeetCode questions I have solved - Created using [LeetHub v2](ht
 ## Monotonic Stack
 |  |
 | ------- |
+| [0739-daily-temperatures](https://github.com/codesadroid/leetcode-solved/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesadroid/leetcode-solved/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## DP on Trees
 |  |
